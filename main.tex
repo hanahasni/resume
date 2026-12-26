@@ -10,6 +10,7 @@
 \usepackage[pdftex]{hyperref}
 \usepackage{fancyhdr}
 \usepackage{tikz}
+\setlist{itemsep=1pt,parsep=0pt,topsep=2pt}
 
 \newcommand{\ExternalLink}{%
     \tikz[x=1.2ex, y=1.2ex, baseline=-0.05ex]{%
@@ -42,8 +43,8 @@
 \addtolength{\oddsidemargin}{-0.375in}
 \addtolength{\evensidemargin}{-0.375in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.6in}
 
 \urlstyle{same}
 
@@ -53,7 +54,7 @@
 
 % Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
+  \vspace{-9pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 %-------------------------
@@ -72,116 +73,118 @@
     \end{tabular*}\vspace{-5pt}
 }
 
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}}
 
-
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
-
-\renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{\normalsize$\bullet$}
+\renewcommand{\labelitemii}{\small$\circ$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{1pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%
 
+\newcommand{\projectHeading}[2]{\item\textbf{#1} $|$ {\small\textit{#2}}}
 
 \begin{document}
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
   \textbf{\href{}{\Large Hana Hasni}} & LinkedIn : \href{https://www.linkedin.com/in/hanahasni/}{www.linkedin.com/in/hanahasni} \\
-  {Second Year Computer Science (Cybersecurity) Student} & Email : \href{mailto:hanahasni26@gmail.com}{hanahasni26@gmail.com} \\ 
-  {Internship Availability : 14th July - 10th October 2025 (13 weeks)} & Mobile : +6019-7485606 \\
+  {Computer Science Fresh Graduate (Specialised in Cybersecurity)} & Email : \href{mailto:hanahasni26@gmail.com}{hanahasni26@gmail.com} \\
+  {} & Mobile : +6019-7485606 \\
 \end{tabular*}
-
 
 %-----------EDUCATION-----------------
 \section{Education}
   \resumeSubHeadingListStart
   \resumeSubheading
-      {Bachelors of Computer Science (Hons.)(Cybersecurity)}{Multimedia University, Cyberjaya}
-      {CGPA: 3.62/4.00}{August 2023 - Present}
+      {Bachelor of Computer Science (Hons.)(Cybersecurity)}{Multimedia University, Cyberjaya}
+      {YTP-MARA Scholar. Graduated with First Class Honours (CGPA: 3.72/4.00)}{August 2023 - August 2026}
   \resumeSubheading
-      {Foundation in Information Technology} {Multimedia University, Cyberjaya}
-      {CGPA: 3.79/4.00}{August 2022 - July 2023}
-    \resumeSubheading
+      {Foundation in Information Technology}{Multimedia University, Cyberjaya}
+      {YTP-MARA Scholar. CGPA: 3.79/4.00}{August 2022 - July 2023}
+  \resumeSubheading
       {Sijil Pelajaran Malaysia (SPM)}{MRSM Parit, Perak}
       {5A+ 1A 3B+ (Pure Science Stream)}{2017 - 2021}
   \resumeSubHeadingListEnd
 
-%-----------Co-curricular-----------------
-
-\section{Co-curricular activities/Leadership Experiences}
-    \resumeSubHeadingListStart
-        \resumeSubheading
-            {Head of Faculty Engagement Division}{IT Society, Multimedia University}
-            {In charge of handling faculty-related issues and increasing visibility and engagement}{January 2025 - Present}
-        \resumeSubheading
-            {Secretary}{Tech Career Days, IT Society}
-            {Managed event documentation and coordinated communication}{January 2025 - Present}
-        \resumeSubheading
-            {Assistant Head of Programme Division} {CodeNection, IT Society}
-            {Managed event flow and coordinated participants to ensure smooth execution}{August 2024 - December 2024}
-        \resumeSubheading
-            {Committee Member of Student Engagement Division }{IT Society, Multimedia University}
-            {Assisted and contributed to activities to increase student engagement}{March 2024 - December 2024}
-        \resumeSubheading
-            {Assistant Event Director}{Theatre Arts of Multimedia University}
-            {Oversaw entire event from logistics and protocol to team coordination }{July 2024 - September 2024}
-
-    \resumeSubHeadingListEnd
-
-\section{Certificates}
+%-----------Work Experience-----------------
+\section{Work Experience}
   \resumeSubHeadingListStart
-    \resumeSubItem{TryHackMe Cybersecurity 101 \href{https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MEUZTDAQQU.pdf}{\ExternalLink}}
-      {Topics Covered: Linux and Windows Fundamentals, Command Line, Networking, Cryptography, Exploitation, Webhacking, Offensive and Defensive Security, Security Solutions, Defesnive Security Tooling, SIEM}
-      \resumeSubItem{C++ Intermediate \href{https://www.sololearn.com/en/certificates/CC-XGJJCORZ}{\ExternalLink}}
-      {Topics Covered: Objects, Classes, Constructors and Destructors, Working with Files, Exceptions}
-      \resumeSubItem{ISC2 Certified in Cybersecurity Self-Paced Training}
-      {Topics Covered: Security principles, Incident Response, Business Continuity and Disaster Recovery Concepts, Access Control Concepts, Network Security, Security Operations}
-      \resumeSubItem{Proofpoint Certified Security Awareness Specialist}
-      {Topics Covered: Security awareness principles, user engagement, threat communication, behavior change, security culture building}
-    
+    \resumeSubheading
+      {Cybersecurity Consultant - IT GRC Intern}{Across Verticals Sdn Bhd}
+      {Internship}{July 2025 - October 2025}
+      \vspace{2pt}\resumeItemListStart
+        \resumeItem{SWIFT CSCF Assessment}{Assessed 16 SWIFT CSCF v2025 controls and reviewed another 16, using evidence reviews, client meetings and a data centre visit; wrote recommendations}
+        \resumeItem{IT Audit}{Reviewed documents from a client's third-party vendor and recorded the security measures}
+        \resumeItem{Cyber Incident Response}{Created a cyber drill checklist from a client's incident response plan, used to run the client's drill}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
 
-%--------Projects------------
-\section{Personal Projects}
+%-----------Projects-----------------
+\section{Projects}
   \resumeSubHeadingListStart
-    \resumeSubItem{Caesar Cipher System \href{https://github.com/hanahasni/caesar-cipher}{\ExternalLink}}
-      {A simple project I made during my first year using Python while exploring my interest in cybersecurity. It is a basic encryption and decryption tool using the Caesar cipher method}
-      \resumeSubItem{To Do List \href{https://github.com/hanahasni/to-do-list}{\ExternalLink}}
-      {My first project which was built using JavaScript, HTML and CSS to strengthen my foundation. In this, users can add and remove tasks which will then be stored on the browser (local storage)}
-
-    \resumeSubHeadingListEnd
-
-%-------------------------------------------
+    \projectHeading{Secure QR Code Scanner (Final Year Project)}{Flutter, Dart, Threat Intelligence APIs}
+      \begin{itemize}[topsep=1pt,itemsep=1pt]
+        \item\small{Developed an Android app that classifies QR code URLs into four risk levels, correctly classifying all 40 test codes}
+        \item\small{Designed 8 on-device heuristic rules, including typosquatting detection for 13 Malaysian banking domains}
+        \item\small{Integrated Google Safe Browsing, URLhaus, PhishTank and AlienVault OTX with parallel queries}
+      \end{itemize}\vspace{0pt}
+    \projectHeading{Web Application Penetration Testing (Group Project)}{Nmap, sqlmap, Hydra, Wireshark}
+      \begin{itemize}[topsep=1pt,itemsep=1pt]
+        \item\small{Exploited 15 weaknesses in a team-built vulnerable website, including SQL injection, stored XSS, IDOR and privilege escalation}
+        \item\small{Created a backdoor user using obtained SSH credentials to demonstrate persistent access}
+      \end{itemize}\vspace{0pt}
+    \projectHeading{Secure Network Design (Group Project)}{Cisco Packet Tracer}
+      \begin{itemize}[topsep=1pt,itemsep=1pt]
+        \item\small{Configured an ASA firewall, NAT, inter-VLAN ACLs and IPS inspection and set up Syslog monitoring}
+        \item\small{Performed risk assessment and threat modelling as the team's Network Security Analyst}
+      \end{itemize}\vspace{0pt}
+  \resumeSubHeadingListEnd
 
 %--------PROGRAMMING SKILLS------------
 \section{Skills}
- \resumeSubHeadingListStart
-   \item{
-        \textbf{Programming}{: Python, C++, HTML, CSS, JavaScript, SQL}
-   }
-   \item{
-        \textbf{Cybersecurity}{: Familiarised with Wireshark, Metasploit, Burp Suite, Hydra, John the Ripper, GoBuster and CyberChef}
-   }
-   \item{
-        \textbf{Others}{: Linux, Cisco Packet Tracer, LaTeX}
-   }
- \resumeSubHeadingListEnd
+  \resumeSubHeadingListStart
+    \resumeSubItem{Programming}
+      {Python, C++, HTML, CSS, JavaScript, SQL, Flutter, Dart}
+    \resumeSubItem{GRC}
+      {SWIFT CSCF v2025, BNM RMiT, ISO/IEC 19790, ISO/IEC 24759}
+    \resumeSubItem{Cybersecurity}
+      {Wireshark, Autopsy, Metasploit, Hydra, CyberChef, Nmap, sqlmap, Burp Suite}
+    \resumeSubItem{Others}
+      {Cisco Packet Tracer, LaTeX}
+  \resumeSubHeadingListEnd
 
 %-------------------------------------------
+\section{Certifications \& Training}
+  \resumeSubHeadingListStart
+    \item\small{Proofpoint Certified Security Awareness Specialist \href{https://www.credly.com/badges/54ec8094-c271-4918-82d1-c47694c5c097}{\ExternalLink}}
+    \item\small{ISC2 Certified in Cybersecurity, Self-Paced Training}
+    \item\small{AWS Academy Cloud Foundations \href{https://www.credly.com/badges/474528ff-2b77-4f1b-ae38-e2c0a164eb59}{\ExternalLink}}
+    \item\small{TryHackMe Cyber Security 101 \href{https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-MEUZTDAQQU.pdf}{\ExternalLink}}
+  \resumeSubHeadingListEnd
+
+%-----------Co-curricular-----------------
+\section{Co-curricular activities/Leadership Experiences}
+    \resumeSubHeadingListStart
+        \resumeSubheading
+            {Community Support}{Malaysia OSINT Community (MOC)}
+            {Manage onboarding process, post captions and feedback forms}{July 2026 - Present}
+        \resumeSubheading
+            {Head of Faculty Engagement Division}{IT Society, Multimedia University}
+            {In charge of handling faculty-related issues and increasing society engagement}{January 2025 - December 2025}
+    \resumeSubHeadingListEnd
 
 %--------Volunteering------------
 \section{Volunteering}
   \resumeSubHeadingListStart
+    \resumeSubItem{Volunteer at SUKMA Selangor 2026}
+      {In charge of PA system, crowd control and venue setup as a technical committee}
     \resumeSubItem{Kalsom Fellow}
-      {Contributed to developing a media literacy module aimed at empowering secondary school students.}
-    \resumeSubItem{Volunteer @ Solidariti Pendidikan}
-      {Volunteered at a Donation Drive to gather  school materials for those affected by the flood.}
-    \resumeSubHeadingListEnd
-%-------------------------------------------
+      {Helped develop a media literacy module for secondary school students}
+  \resumeSubHeadingListEnd
 
 \end{document}
